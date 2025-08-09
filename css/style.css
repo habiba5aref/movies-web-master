@@ -1,0 +1,254 @@
+ *{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  list-style: none;
+  text-decoration: none;
+  scroll-padding-top: 2rem;
+} 
+
+ body {
+  font-family: 'Poppins', sans-serif;
+  background: var(--text-color);
+  color: var(--bg-color);
+}
+
+
+.nav-link.custom-link {
+  color: red !important;
+  font-weight: 500;
+  position: relative;
+  margin: 0 15px;
+  padding-bottom: 5px;
+  transition: color 0.3s ease;
+}
+
+.nav-link.custom-link::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 100%;
+  height: 2px;
+  background-color: red;
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 0.3s ease;
+}
+
+.nav-link.custom-link:hover::after {
+  transform: scaleX(1);
+}
+
+.nav-link.custom-link.active::after {
+  transform: scaleX(1);
+}
+
+/*End Navbar*/
+
+/*Start Home*/
+.home {
+  width: 100%;
+  min-height: 100vh;
+  background-image: url("../img/home3.jpg");
+  background-size: cover;
+  background-position: center;
+  position: relative;
+}
+
+.home .btn:hover {
+  background-color: #fa1216;
+}
+/*End Home*/
+
+/*Start Movies*/
+.movies {
+  background-color: black;
+  padding: 2rem 0;
+}
+
+.heading {
+  color: white; 
+  font-size: 1.2rem; 
+  font-weight: 500; 
+  text-transform: uppercase; 
+  text-align:center; 
+  margin-bottom: 0.5rem; 
+  
+}
+
+.heading::after {
+  content: ""; 
+  display: block; 
+  width: 80%; 
+  height: 2px; 
+  background: red; 
+  margin: 0.3rem auto 2rem auto; 
+}
+.movies-container {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr); 
+  gap: 1rem;
+  max-width: 1200px;
+  margin: auto;
+}
+
+.box {
+  color: white;
+  text-align: center;
+}
+
+.box h3 {
+  font-size: 1rem;
+  font-weight: bold;
+  color: red; 
+  margin-top: 0.5rem;
+}
+
+.box span {
+  font-size: 13px;
+  color: #ccc;
+}
+
+.box-img {
+  width: 100%;
+  height: 270px;
+}
+
+.box-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: 0.2s all linear;
+}
+
+.box-img img:hover {
+  transform: translateY(-10px);
+}
+/*End Movies*/
+
+/*Start Coming Soon*/
+.coming {
+  background-color: black;
+  padding: 2rem 0;
+}
+
+.heading {
+  color: white; 
+  font-size: 1.2rem; 
+  font-weight: 500; 
+  text-transform: uppercase; 
+  text-align:center; 
+  margin-bottom: 0.5rem; 
+  
+}
+
+.heading::after {
+  content: ""; 
+  display: block; 
+  width: 80%; 
+  height: 2px; 
+  background: red; 
+  margin: 0.3rem auto 2rem auto; 
+}
+.coming-container {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr); 
+  gap: 1rem;
+  max-width: 1200px;
+  margin: auto;
+}
+
+.box {
+  color: white;
+  text-align: center;
+}
+
+.box h3 {
+  font-size: 1rem;
+  font-weight: bold;
+  color: red; 
+  margin-top: 0.5rem;
+}
+
+.box span {
+  font-size: 13px;
+  color: #ccc;
+}
+
+.box-img {
+  width: 100%;
+  height: 270px;
+}
+
+.box-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: 0.2s all linear;
+}
+
+.box-img img:hover {
+  transform: translateY(-10px);
+}
+/*End Coming Soon*/
+
+/*Start News*/
+.newsletter-dark {
+  background-color: black; 
+  padding-top: 80px;
+}
+
+.subscribe-btn {
+  background-color: #e50914 !important; 
+  color: #fff !important;              
+  border: none !important;
+  padding: 0.7rem 1.4rem !important;
+  border-radius: 0.5rem !important;
+}
+
+.subscribe-btn:hover {
+  background-color: #b0060f !important; 
+  color: #fff !important;
+}
+
+#newsletter .form-control::placeholder {
+  color: var(--text-color, #666);
+  font-size: 0.8rem;
+  font-weight: 400;
+}
+/*End News*/
+
+/*Start Footer*/
+.footer-custom {
+  background-color: #000; 
+}
+
+/* Social Icons */
+.social-icon {
+  width: 55px;
+  height: 55px;
+  border-radius: 50%;
+  font-size: 2rem;
+  background-color: var(--bg-color, #fff);
+  color: var(--main-color, #e50914);
+  border: 4px solid rgba(2, 3, 7, 0.4);
+  transition: 0.2s all linear;
+  text-decoration: none;
+}
+
+.social-icon:hover {
+  background-color: var(--main-color, #e50914);
+  color: var(--bg-color, #fff);
+}
+
+/* Copy Rights*/
+.copy-right .brand-name {
+  color: var(--main-color, #e50914); 
+  cursor: pointer;
+}
+/*End Footer*/
+
+
+
+
